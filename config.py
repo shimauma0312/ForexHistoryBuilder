@@ -1,6 +1,5 @@
 """
 設定管理モジュール
-ForexHistoryBuilder用の設定を管理します
 """
 
 import os

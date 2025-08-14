@@ -1,6 +1,5 @@
 """
 MT5接続用モジュール
-ForexHistoryBuilder用のMT5接続機能を提供します
 """
 
 import logging

@@ -1,6 +1,5 @@
 """
-ForexHistoryBuilder クイック検証スクリプト
-基本的な動作確認を行います
+ForexHistoryBuilder クイック検証
 """
 
 import sys

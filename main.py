@@ -1,6 +1,5 @@
 """
 ForexHistoryBuilder メインエントリーポイント
-.envファイルの設定に基づいてヒストリカルデータを生成します
 """
 
 import sys
